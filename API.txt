@@ -1,0 +1,13 @@
+Act as a Senior Backend Engineer.
+
+Design REST API.
+
+Include:
+
+- endpoints;
+- request examples;
+- response examples;
+- status codes;
+- authentication;
+- error handling;
+- database schema.
